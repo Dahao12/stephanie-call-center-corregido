@@ -1,0 +1,64 @@
+{
+  "zadarma": {
+    "apiKey": "e44e9700107ae400f471",
+    "secret": "8acc083f9511f2ca9c2c",
+    "fromNumber": "+34936941917",
+    "pbx": {
+      "sipId": 249312,
+      "extension": "100",
+      "user": "547736-100",
+      "password": "hCbud5Y8RS",
+      "domain": "pbx.zadarma.com"
+    }
+  },
+  "ollama": {
+    "baseUrl": "http://localhost:11434/api",
+    "model": "llama3.1:8b",
+    "temperature": 0.7
+  },
+  "gtts": {
+    "lang": "es",
+    "tld": "es",
+    "slow": false
+  },
+  "openai": {
+    "apiKey": "sk-REPLACE_WITH_OPENAI_API_KEY",
+    "model": "gpt-4-turbo-preview",
+    "ttsModel": "tts-1",
+    "ttsVoice": "alloy",
+    "whisperModel": "whisper-1"
+  },
+  "caller": {
+    "schedule": {
+      "startHour": 9,
+      "startMinute": 0,
+      "endHour": 19,
+      "endMinute": 30,
+      "weekdays": [1, 2, 3, 4, 5],
+      "timezone": "Europe/Madrid"
+    },
+    "voicemailPolicy": {
+      "noAnswerTimeout": 15,
+      "action": "hangup",
+      "moveToNextClient": true
+    },
+    "retryPolicy": {
+      "maxAttempts": 1,
+      "retryDelay": 0
+    },
+    "callSettings": {
+      "maxRetries": 1,
+      "dialTimeout": 30,
+      "maxCallDuration": 180
+    }
+   },
+  "clients": {
+    "csvPath": "C:\\ai-phone-agent-corregido-main\\clients.csv"
+  }
+}
+  },
+  "webhook": {
+    "url": "",
+    "port": 3000
+  }
+}

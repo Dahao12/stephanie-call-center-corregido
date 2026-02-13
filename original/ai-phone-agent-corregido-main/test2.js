@@ -1,0 +1,1 @@
+const {Api} = require('zadarma-api');  const c = new Api('KEY', 'SECRET');  c.call('/v1/pbx/request/', {from:'547736-100', to:'34610243061'}).then(r =, r); return new Promise(res=,12000));}).catch(e=, e.message)); 
